@@ -27,6 +27,7 @@ requirements:
     - pip
     - python ${{ python_min }}.*
     - python-sbom >=0.1.2
+    - python-sbom-backend >=0.1
   run:
     - packaging >=26.3
     - python >=${{ python_min }}
