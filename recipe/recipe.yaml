@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.14.1"
+  version: "1.14.2"
   python_check_max: "3.15"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pyproject-api/pyproject_api-${{ version }}.tar.gz
-  sha256: dead4b9c575bffaa898c932c29ab9dd5ca90941d2d4afd0f5e22603ac9091d77
+  sha256: ca518ea59b8640691cda7dbb5ece3f3006c784a468640fc1bfa8cb18c8d9f9b3
 
 build:
   number: 0
